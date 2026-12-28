@@ -1,6 +1,6 @@
 # file-blazesky
 
-BlazeSky App
+1. BlazeSky App
 
 Fitur aplikasi nya:
 • Tools
