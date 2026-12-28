@@ -13,11 +13,11 @@ Create Qr Code<br>
 Minify Html<br>
 Create Brat Sticker<br>
 
-• Downloader
--Tiktok Downloader
--Youtube Downloader
--Instagram Downloader
--Pinterest Downloader
--Spotify Downloader
+• Downloader<br>
+Tiktok Downloader<br>
+Youtube Downloader<br>
+Instagram Downloader<br>
+Pinterest Downloader<br>
+Spotify Downloader<br>
 
 • AI
