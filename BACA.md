@@ -1,6 +1,6 @@
 # file-blazesky
 
-1. BlazeSky App
+BlazeSky App
 Fitur aplikasi nya:
 • Tools
 -Konverter Warna
