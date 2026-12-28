@@ -4,8 +4,8 @@
 Fitur aplikasi nya:
 
 • Tools<br>
-- Konverter Warna<br>
--Kompres Pdf
+Konverter Warna<br>
+Kompres Pdf
 -Gabungkan Pdf
 -Base64
 -Auto Translate
