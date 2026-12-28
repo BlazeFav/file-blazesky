@@ -1,10 +1,10 @@
 # file-blazesky
 
-~ BlazeSky App<br>
+~ BlazeSky Apk<br>
 Fitur aplikasi nya:
 
-• Tools
--Konverter Warna
+• Tools<br>
+-Konverter Warna<br>
 -Kompres Pdf
 -Gabungkan Pdf
 -Base64
