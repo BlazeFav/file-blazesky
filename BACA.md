@@ -5,13 +5,13 @@ Fitur aplikasi nya:
 
 • Tools<br>
 Konverter Warna<br>
-Kompres Pdf
--Gabungkan Pdf
--Base64
--Auto Translate
--Create Qr Code
--Minify Html
--Create Brat Sticker
+Kompres Pdf<br>
+Gabungkan Pdf<br>
+Base64<br>
+Auto Translate<br>
+Create Qr Code<br>
+Minify Html<br>
+Create Brat Sticker<br>
 
 • Downloader
 -Tiktok Downloader
